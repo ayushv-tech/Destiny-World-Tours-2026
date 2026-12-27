@@ -1,149 +1,710 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet"
-    href="style.css">
+    <title>Destiny World Tours | Explore The World</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
 
-    <div class="logo">Destiny World Tours</div>
+<!-- NAVBAR -->
 
-    <ul>
-        <li>Home</li>
-        <li>Packages</li>
-        <li>Destinations</li>
-        <li>Gallery</li>
-        <li>Contact</li>
+<nav class="navbar" id="navbar">
+    <div class="logo">✈ Destiny <span>World Tours</span></div>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#hotels">Hotels</a></li>
+        <li><a href="#contact">Contact</a></li>
     </ul>
 
+    <a href="#packages" class="nav-btn">Explore Trips →</a>
 </nav>
-    <section class="hero">
 
-    <h1>Destiny World Tours</h1>
 
-    <p>Discover The World's Best Destinations</p>
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
 
-    <button>Explore Packages</button>
+        <h1>
+            Explore The World.<br>
+            <span>Live Your Dreams.</span>
+        </h1>
 
+        <p>
+            Discover beautiful destinations and create
+            unforgettable memories with Destiny World Tours.
+        </p>
+
+        <a href="#packages" class="primary-btn">
+            Explore Packages →
+        </a>
+    </div>
+
+    <div class="search-box">
+        <div>
+            <label for="destination-search">Destination</label>
+            <input
+                type="text"
+                id="destination-search"
+                placeholder="Where do you want to go?"
+            >
+        </div>
+
+        <button type="button" class="search-btn" id="search-trips">
+            Search Trips →
+        </button>
+    </div>
 </section>
-<section class="packages">
 
-    <h2>Popular Packages</h2>
+<!-- PACKAGES -->
+<section class="packages section" id="packages">
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE THE WORLD</p>
+        <h2>Popular Tour Packages</h2>
+        <p>Find your next unforgettable holiday.</p>
+    </div>
 
     <div class="package-container">
+        <p>Loading amazing destinations...</p>
+    </div>
+</section>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
-
-            <h3>Dubai Tour</h3>
-
-            <p>4 Days / 3 Nights</p>
-
-            <p>Starting From ₹50,000</p>
-
-            <button>Book Now</button>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
-
-            <h3>Paris Tour</h3>
-
-            <p>5 Days / 4 Nights</p>
-
-            <p>Starting From ₹89,999</p>
-
-            <button>Book Now</button>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd">
-
-            <h3>Maldives Tour</h3>
-
-            <p>3 Days / 2 Nights</p>
-
-            <p>Starting From ₹69,999</p>
-
-            <button>Book Now</button>
-        </div>
-
-        <div class="card">
-    <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be">
-
-    <h3>Australia Tour</h3>
-
-    <p>6 Days / 5 Nights</p>
-
-    <p>Starting From ₹1,20,000</p>
-
-    <button>Book Now</button>
-</div>
-
-<div class="card">
-    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad">
-
-    <h3>London Tour</h3>
-
-    <p>5 Days / 4 Nights</p>
-
-    <p>Starting From ₹99,999</p>
-
-    <button>Book Now</button>
-</div>
-
-<div class="card">
-    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
-
-    <h3>India Tour</h3>
-
-    <p>4 Days / 3 Nights</p>
-
-    <p>Starting From ₹39,999</p>
-
-    <button>Book Now</button>
-</div>
-
+<!-- DESTINATIONS -->
+<section class="destinations section" id="destinations">
+    <div class="section-heading">
+        <p class="eyebrow">FIND YOUR NEXT ADVENTURE</p>
+        <h2>Explore Top Destinations</h2>
+        <p>Discover amazing places around the world.</p>
     </div>
 
-</section>
-<section class="gallery">
+    <div class="destination-grid">
 
-    <h2>Destination Gallery</h2>
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+                 alt="Dubai">
+            <div class="destination-info">
+                <h3>Dubai</h3>
+                <p>Experience luxury and adventure.</p>
+                <button type="button" data-destination="Dubai">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a"
+                 alt="Paris">
+            <div class="destination-info">
+                <h3>Paris</h3>
+                <p>Discover the city of romance.</p>
+                <button type="button" data-destination="Paris">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+                 alt="London">
+            <div class="destination-info">
+                <h3>London</h3>
+                <p>Explore history and modern culture.</p>
+                <button type="button" data-destination="London">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd"
+                 alt="Maldives">
+            <div class="destination-info">
+                <h3>Maldives</h3>
+                <p>Enjoy beautiful tropical beaches.</p>
+                <button type="button" data-destination="Maldives">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be"
+                 alt="Australia">
+            <div class="destination-info">
+                <h3>Australia</h3>
+                <p>Experience nature and adventure.</p>
+                <button type="button" data-destination="Australia">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523"
+                 alt="India">
+            <div class="destination-info">
+                <h3>India</h3>
+                <p>Explore incredible Indian destinations.</p>
+                <button type="button" data-destination="India">
+                    Explore →
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us section">
+    <div class="section-heading">
+        <p class="eyebrow">WHY CHOOSE US</p>
+        <h2>Travel With Confidence</h2>
+        <p>Making every journey special and memorable.</p>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <span>🌍</span>
+            <h3>Best Destinations</h3>
+            <p>Explore beautiful places around the world.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>💰</span>
+            <h3>Affordable Packages</h3>
+            <p>Enjoy memorable trips at great prices.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🤝</span>
+            <h3>Trusted Service</h3>
+            <p>We make your travel experience simple.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+    <div class="section-heading">
+        <p class="eyebrow">TRAVEL INSPIRATION</p>
+        <h2>Beautiful Moments</h2>
+        <p>Take a glimpse at the beauty waiting for you.</p>
+    </div>
 
     <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+             alt="Beautiful beach">
 
-        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a"
+             alt="Paris">
 
-        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+             alt="Dubai">
 
-        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523"
+             alt="India">
 
-        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be"
+             alt="Australia">
 
-        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be">
+        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+             alt="London">
+    </div>
+</section>
 
-        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad">
+<!-- Hotels Section -->
+<section class="hotels-section" id="hotels">
+    <div class="section-heading">
+        <h2>Popular <span>Hotels</span></h2>
+        <p>Find comfortable stays for your next journey.</p>
+    </div>
+
+    <div class="hotel-container">
+
+        <div class="hotel-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" alt="Luxury hotel">
+            <div class="hotel-info">
+                <h3>Grand Palace Hotel</h3>
+                <p>📍 Dubai, UAE</p>
+                <p>⭐ 5 Star Hotel</p>
+                <h4>₹5,999 / Night</h4>
+                <button class="hotel-book-btn" onclick="openHotelModal('Grand Palace Hotel')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" alt="Resort hotel">
+            <div class="hotel-info">
+                <h3>Ocean View Resort</h3>
+                <p>📍 Maldives</p>
+                <p>⭐ 5 Star Resort</p>
+                <h4>₹8,499 / Night</h4>
+                <button class="hotel-book-btn" onclick="openHotelModal('Ocean View Resort')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600" alt="Premium hotel">
+            <div class="hotel-info">
+                <h3>Royal London Stay</h3>
+                <p>📍 London, UK</p>
+                <p>⭐ 4 Star Hotel</p>
+                <h4>₹6,499 / Night</h4>
+                <button class="hotel-book-btn" onclick="openHotelModal('Royal London Stay')">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Hotel Booking Modal -->
+<div class="booking-modal" id="hotel-modal" style="display:none;">
+
+    <form class="booking-form" id="hotel-booking-form">
+
+        <button type="button" class="close-modal"
+        id="close-hotel-modal">✕</button>
+
+        <h2>Book Your Hotel</h2>
+        <p id="selected-hotel-name">Hotel Name</p>
+
+        <input type="text" id="hotel-customer-name"
+        placeholder="Your Full Name" required>
+
+        <input type="email" id="hotel-customer-email"
+        placeholder="Your Email" required>
+
+        <label>Check-in Date</label>
+        <input type="date" id="hotel-check-in" required>
+
+        <label>Check-out Date</label>
+        <input type="date" id="hotel-check-out" required>
+
+        <input type="number" id="hotel-rooms"
+        placeholder="Number of Rooms" min="1" required>
+
+        <input type="number" id="hotel-guests"
+        placeholder="Number of Guests" min="1" required>
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Plan Your Next Journey</h2>
+        <p>Have a question? Send us a message.</p>
+    </div>
+
+    <form id="contact-form">
+        <input type="text" id="contact-name"
+               placeholder="Your Name" required>
+
+        <input type="email" id="contact-email"
+               placeholder="Your Email" required>
+
+        <input type="text" id="contact-subject"
+               placeholder="Subject" required>
+
+        <textarea id="contact-message"
+                  placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message →</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>✈ Destiny <span>World Tours</span></h2>
+            <p>Explore the world with comfort and luxury. Create unforgettable memories with us.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#packages">Packages</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📧 destinyworldtours@gmail.com</p>
+            <p>📞 +91 9876543210</p>
+            <p>📍 Indore, India</p>
+        </div>
+
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        </div>
 
     </div>
 
-</section>
-    <footer>
-
-    <h2>Destiny World Tours</h2>
-
-    <p>Explore The World With Comfort & Luxury</p>
-
-    <p>Email: destinyworldtours@gmail.com</p>
-
-    <p>Contact: +91 9876543210</p>
-
-    <p>© 2026 Destiny World Tours. All Rights Reserved.</p>
-
+    <div class="footer-bottom">
+        <p>© 2026 Destiny World Tours. All Rights Reserved.</p>
+    </div>
 </footer>
+
+
+<script>
+
+// PACKAGE IMAGES
+const packageImages = {
+    'Dubai Tour': 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c',
+    'Paris Tour': 'https://images.unsplash.com/photo-1499856871958-5b9627545d1a',
+    'Maldives Tour': 'https://images.unsplash.com/photo-1573843981267-be1999ff37cd',
+    'Australia Tour': 'https://images.unsplash.com/photo-1523482580672-f109ba8cb9be',
+    'London Tour': 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad',
+    'India Tour': 'https://images.unsplash.com/photo-1564507592333-c60657eea523'
+};
+
+// LOAD PACKAGES FROM MYSQL BACKEND
+async function loadPackages() {
+    try {
+        const response = await fetch('http://localhost:3000/api/packages');
+
+        if (!response.ok) {
+            throw new Error('Unable to fetch packages');
+        }
+
+        const packages = await response.json();
+        const container = document.querySelector('.package-container');
+
+        container.innerHTML = '';
+
+        packages.forEach(pkg => {
+            const card = document.createElement('div');
+            card.className = 'card';
+
+            const img = document.createElement('img');
+            img.src = packageImages[pkg.name] || '';
+            img.alt = pkg.name;
+
+            const info = document.createElement('div');
+            info.className = 'card-info';
+
+            const heading = document.createElement('h3');
+            heading.textContent = pkg.name;
+
+            const destination = document.createElement('p');
+            destination.textContent = '📍 ' + (pkg.destination || '');
+
+            const duration = document.createElement('p');
+            duration.textContent = '🕒 ' + (pkg.duration || '');
+
+            const price = document.createElement('h4');
+            price.textContent = '₹' + Number(pkg.price).toLocaleString('en-IN');
+
+            const button = document.createElement('button');
+            button.textContent = 'Book Now →';
+
+            // BOOKING POPUP
+            button.addEventListener('click', () => {
+
+                if (document.querySelector('.booking-modal')) return;
+
+                const modal = document.createElement('div');
+                modal.className = 'booking-modal';
+
+                const form = document.createElement('form');
+                form.className = 'booking-form';
+
+                form.innerHTML = `
+                    <button type="button" class="close-modal">✕</button>
+                    <h2>Book Your Tour</h2>
+                    <p class="booking-package"></p>
+                    <input type="text" id="customer_name"
+                           placeholder="Your Name" required>
+                    <input type="email" id="customer_email"
+                           placeholder="Your Email" required>
+                    <input type="date" id="travel_date" required>
+                    <input type="number" id="persons"
+                           placeholder="Number of Persons"
+                           min="1" required>
+                    <button type="submit">Confirm Booking</button>
+                `;
+
+                form.querySelector('.booking-package').textContent = pkg.name;
+
+                modal.appendChild(form);
+                document.body.appendChild(modal);
+
+                const dateInput = form.querySelector('#travel_date');
+                dateInput.min = new Date().toISOString().split('T')[0];
+
+                form.querySelector('.close-modal').addEventListener('click', () => {
+                    modal.remove();
+                });
+
+                modal.addEventListener('click', e => {
+                    if (e.target === modal) modal.remove();
+                });
+
+                // SAVE BOOKING
+                form.addEventListener('submit', async e => {
+                    e.preventDefault();
+
+                    const bookingData = {
+                        package_id: pkg.id,
+                        customer_name: form.querySelector('#customer_name').value,
+                        customer_email: form.querySelector('#customer_email').value,
+                        travel_date: form.querySelector('#travel_date').value,
+                        persons: form.querySelector('#persons').value
+                    };
+
+                    try {
+                        const response = await fetch('http://localhost:3000/api/bookings', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json'
+                            },
+                            body: JSON.stringify(bookingData)
+                        });
+
+                        const result = await response.json();
+                        alert(result.message);
+
+                
+
+                    } catch (error) {
+                        alert('Booking failed!');
+                        console.error(error);
+                    }
+                });
+            });
+
+            info.append(heading, destination, duration, price, button);
+            card.append(img, info);
+            container.appendChild(card);
+        });
+
+    } catch (error) {
+        document.querySelector('.package-container').textContent =
+            'Unable to load packages. Please start the backend server.';
+
+        console.error(error);
+    }
+}
+
+loadPackages();
+
+// SEARCH PACKAGES
+function searchPackages() {
+    const search = document.getElementById('destination-search')
+        .value.trim().toLowerCase();
+
+    const cards = document.querySelectorAll('.package-container .card');
+    let found = 0;
+
+    cards.forEach(card => {
+        const matches = card.textContent.toLowerCase().includes(search);
+
+        card.style.display = matches ? '' : 'none';
+
+        if (matches) found++;
+    });
+
+    document.getElementById('packages').scrollIntoView({
+        behavior: 'smooth'
+    });
+
+    if (cards.length > 0 && found === 0) {
+        alert('No packages found. Try another destination.');
+    }
+}
+
+document.getElementById('search-trips').addEventListener('click', searchPackages);
+
+document.getElementById('destination-search').addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+        e.preventDefault();
+        searchPackages();
+    }
+});
+
+// DESTINATION EXPLORE BUTTONS
+document.querySelectorAll('[data-destination]').forEach(button => {
+    button.addEventListener('click', () => {
+        const destination = button.dataset.destination;
+
+        document.getElementById('destination-search').value = destination;
+
+        searchPackages();
+    });
+});
+
+// CONTACT FORM
+document.getElementById('contact-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const contactData = {
+        name: document.getElementById('contact-name').value,
+        email: document.getElementById('contact-email').value,
+        subject: document.getElementById('contact-subject').value,
+        message: document.getElementById('contact-message').value
+    };
+
+    try {
+        const response = await fetch('http://localhost:3000/api/contact', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(contactData)
+        });
+
+        const result = await response.json();
+        if (response.ok) {
+    modal.remove();
+
+    const successBox = document.createElement('div');
+    successBox.className = 'booking-success';
+
+    successBox.innerHTML = `
+        <div class="success-content">
+            <div class="success-icon">✓</div>
+            <h2>Booking Successful!</h2>
+            <p>${result.message}</p>
+            <button class="success-close">Continue Exploring</button>
+        </div>
+    `;
+
+    document.body.appendChild(successBox);
+
+    successBox.querySelector('.success-close').addEventListener('click', () => {
+        successBox.remove();
+    });
+} else {
+    if (response.ok) {
+    modal.remove();
+
+    const successBox = document.createElement('div');
+    successBox.className = 'booking-success';
+
+    successBox.innerHTML = `
+        <div class="success-content">
+            <div class="success-icon">✓</div>
+            <h2>Booking Successful!</h2>
+            <p>${result.message}</p>
+            <button class="success-close">Continue Exploring</button>
+        </div>
+    `;
+
+    document.body.appendChild(successBox);
+
+    successBox.querySelector('.success-close').addEventListener('click', () => {
+        successBox.remove();
+    });
+} else {
+    alert(result.message);
+}
+}
+
+        if (response.ok) this.reset();
+
+    } catch (error) {
+        alert('Message sending failed!');
+        console.error(error);
+    }
+});
+
+const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+
+    menuToggle.textContent =
+        navLinks.classList.contains('active') ? '✕' : '☰';
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.textContent = '☰';
+    });
+});
+
+// HOTEL BOOKING FUNCTIONALITY
+
+const hotelModal = document.getElementById('hotel-modal');
+const hotelForm = document.getElementById('hotel-booking-form');
+const hotelName = document.getElementById('selected-hotel-name');
+
+function openHotelModal(name) {
+    hotelName.textContent = name;
+    hotelModal.style.display = 'flex';
+}
+
+document.getElementById('close-hotel-modal').addEventListener('click', () => {
+    hotelModal.style.display = 'none';
+});
+
+hotelForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const bookingData = {
+        customer_name: document.getElementById('hotel-customer-name').value,
+        customer_email: document.getElementById('hotel-customer-email').value,
+        hotel_name: hotelName.textContent,
+        check_in: document.getElementById('hotel-check-in').value,
+        check_out: document.getElementById('hotel-check-out').value,
+        rooms: document.getElementById('hotel-rooms').value,
+        guests: document.getElementById('hotel-guests').value
+    };
+
+    if (bookingData.check_out <= bookingData.check_in) {
+        alert('Check-out date must be after check-in date!');
+        return;
+    }
+
+    try {
+        const response = await fetch('http://localhost:3000/api/hotel-bookings', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(bookingData)
+        });
+
+        const result = await response.json();
+
+        alert(result.message);
+
+        if (response.ok) {
+            hotelForm.reset();
+            hotelModal.style.display = 'none';
+        }
+
+    } catch (error) {
+        alert('Hotel booking failed!');
+        console.error(error);
+    }
+});
+
+</script>
+
 </body>
 </html>

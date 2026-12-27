@@ -103,7 +103,7 @@ h2 {
     <script>
 async function loadBookings() {
     try {
-        const response = await fetch('http://localhost:3000/api/bookings');
+        const response = await fetch("https://destiny-world-tours-backend.onrender.com/api/packages");
         const bookings = await response.json();
 
         const container = document.getElementById('bookings-container');
@@ -144,7 +144,7 @@ loadBookings();
 
 async function loadMessages() {
     try {
-        const response = await fetch('http://localhost:3000/api/contact-messages');
+        const response = await fetch("https://destiny-world-tours-backend.onrender.com/api/packages");
         const messages = await response.json();
         document.getElementById('total-messages').textContent = messages.length;
 

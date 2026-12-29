@@ -422,11 +422,12 @@ async function loadPackages() {
 
             // BOOKING POPUP
             button.addEventListener('click', () => {
+                console.log("PACKAGE BOOK BUTTON CLICKED");
 
-                if (document.querySelector('.booking-modal')) return;
+                if (document.querySelector('.booking-modal.package-modal')) return;
 
                 const modal = document.createElement('div');
-                modal.className = 'booking-modal';
+                modal.className = 'booking-modal package-modal';
                 modal.style.display = 'flex';
 
                 const form = document.createElement('form');
@@ -548,6 +549,7 @@ document.getElementById('destination-search').addEventListener('keydown', e => {
 // DESTINATION EXPLORE BUTTONS
 document.querySelectorAll('[data-destination]').forEach(button => {
     button.addEventListener('click', () => {
+        alert("Button Click Working!");
         console.log("Book Now button clicked");
         const destination = button.dataset.destination;
 
